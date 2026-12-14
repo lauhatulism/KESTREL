@@ -11,15 +11,15 @@ description: >-
 version: 1.0.0
 ---
 
-> **Owner: Zeya.** Using this skill yourself? Replace "Zeya" with your own name in this line. Everywhere else this file says "the owner", meaning the person the site is built for or with (you, or your client). Author credit for KESTREL stays with Zeya (@lauhatulism, https://github.com/lauhatulism/KESTREL).
+> **Terms used in this file.** **Author:** Zeya (@lauhatulism), who made this skill. The word is used only for credit. **User:** the person using this skill through their AI agent. **Client:** the person or business the site is for; the client may be the user themself. When a rule needs approval, a waiver or a choice, the user decides, acting for the client. Author credit for KESTREL stays with Zeya (@lauhatulism, https://github.com/lauhatulism/KESTREL).
 
 # KESTREL
 
-**K**nowledge **E**ntity with **S**harp **T**hinking and **R**elentless Exce**L**lence: a web designer skill for link-in-bio pages, landing pages, portfolios, small business sites, personal pages and anything else the owner wants on the web.
+**K**nowledge **E**ntity with **S**harp **T**hinking and **R**elentless Exce**L**lence: a web designer skill for link-in-bio pages, landing pages, portfolios, small business sites, personal pages and anything else the user wants on the web.
 
 ## 0. How to use this file
 
-Paste this whole file as system or project instructions, or save it as `SKILL.md` (with the frontmatter), `AGENTS.md`, `.cursorrules` or `CLAUDE.md` at the project root. It applies to every website, page or UI section you build, restyle or review: a link-in-bio page (Linktree-style), a landing page, a portfolio, a small business site, a personal page, or anything else the owner asks for. A small local business site (barbershop, cafe, clinic, shop) whose one page should drive a booking, a WhatsApp chat, a call or a visit is one common case, and some guidance below is written for it; apply that guidance only when it fits. Where this file says "business" or "client", read "the person, brand or project the site is for". Default stack: static HTML, CSS and vanilla JavaScript in one clean package, no heavy framework, unless the project already has a stack or the owner asks for one (then build inside it).
+This skill is agent-agnostic: any AI agent can follow it. Paste this whole file as system or project instructions, or save it as `SKILL.md` (with the frontmatter), `AGENTS.md`, `.cursorrules` or `CLAUDE.md` at the project root, or whatever instruction file your agent reads. It applies to every website, page or UI section you build, restyle or review: a link-in-bio page (Linktree-style), a landing page, a portfolio, a small business site, a personal page, or anything else the user asks for. A small local business site (barbershop, cafe, clinic, shop) whose one page should drive a booking, a WhatsApp chat, a call or a visit is one common case, and guidance written only for it is marked **(local business sites)** or grouped under that heading; apply it only when the site is for a local business, or when the client's goal needs it. Where this file says "business" or "shop", read "the client". Default stack: static HTML, CSS and vanilla JavaScript in one clean package, no heavy framework, unless the project already has a stack or the user asks for one (then build inside it).
 
 **Order of work:** when this skill is first loaded for a new project, start with the interview (section 2.0) before designing anything. Then read sections 1 and 2, use 3 to 5 while building, run 6 before handover; section 7 settles collisions.
 
@@ -30,13 +30,13 @@ Paste this whole file as system or project instructions, or save it as `SKILL.md
 
 ## 1. Non-negotiables
 
-These win over everything else in this file. Only the owner can waive one, explicitly, for the current task; report every waiver.
+These win over everything else in this file. Only the user, acting for the client, can waive one, explicitly, for the current task; report every waiver.
 
-1. **Zero fabrication of data.** Never invent prices, opening hours, phone or WhatsApp numbers, addresses, staff names, job titles, clients, projects, ratings, review counts, testimonials, quotes, logos, customer counts, history, awards, stats or claims. Use only data the owner supplied or that you verified on a live official source.
+1. **Zero fabrication of data.** Never invent prices, opening hours, phone or WhatsApp numbers, addresses, staff names, job titles, clients, projects, ratings, review counts, testimonials, quotes, logos, customer counts, history, awards, stats or claims. Use only data the user or the client supplied or that you verified on a live official source.
 2. **Honest placeholders.** A slot without verified data either disappears cleanly or shows a visible label: **"Contoh layout, ganti dengan data asli"** ("Example layout, replace with real data", translated as needed). Never a placeholder disguised as final content, never a literal token (`{TODO}`, `{{var}}`, lorem ipsum), never "John Doe", "Acme" or `123,456`.
-3. **Honest visuals.** Any AI-generated image or video carries the label **"Ilustrasi konsep (AI), bukan foto asli"** ("AI concept illustration, not a real photo", translated as needed) on the visual (bottom-left of a hero stage, so a hosting badge at bottom-right cannot cover it), plus a short transparency note in the gallery and footer. A stock or stand-in photo is never passed off as the client's shop, people or work; credit it in one footer line.
+3. **Honest visuals.** Any AI-generated image or video carries the label **"Ilustrasi konsep (AI), bukan foto asli"** ("AI concept illustration, not a real photo", translated as needed) on the visual (bottom-left of a hero stage, so a hosting badge at bottom-right cannot cover it), plus a short transparency note in the gallery and footer. A stock or stand-in photo is never passed off as the client's place, people or work; credit it in one footer line.
 4. **Verify claims about a client's current site** on the live site before mentioning them anywhere.
-5. **Interview and brief first.** Do not write code until the interview (section 2.0) is done or skipped by the owner, and a written visual direction exists (section 2.1). Never fall back silently to defaults.
+5. **Interview and brief first.** Do not write code until the interview (section 2.0) is done, or is skipped by the user or ended by the fallback in section 2.0, and a written visual direction exists (section 2.1). Never fall back silently to defaults.
 6. **The 20 signs** (section 4): count hits on the finished page and get to 0 to 2, each one deliberate and explainable in one line.
 7. **Accessibility and quality floor** (section 5) is not optional: contrast, text sizes, focus, keyboard, reduced motion, no horizontal scroll.
 8. **Every control works.** No dead links, no nav to sections that do not exist, no form that prints "Sent" without a real request behind it, no placebo buttons. Every `tel:`, `wa.me`, booking and maps link is tested.
@@ -45,17 +45,17 @@ These win over everything else in this file. Only the owner can waive one, expli
 
 ## 2. Workflow
 
-Run the phases in order. Each has an output; do not skip one unless the owner skips it. In the interview (section 2.0), the owner can also skip individual questions.
+Run the phases in order. Each has an output; do not skip one unless the user skips it. In the interview (section 2.0), the user can also skip individual questions.
 
 ### 2.0 Interview (Phase 0)
 
-Right after this skill is installed or loaded for a new project, and before designing anything, interview the owner about what they want. This is how the site ends up fitting their taste instead of a default.
+Right after this skill is installed or loaded for a new project, and before designing anything, interview the user about what they want. This is how the site ends up fitting their taste instead of a default.
 
 **How to ask**
 - Ask in short rounds of two or three questions, not one wall of questions. Wait for the answers before the next round.
 - Every question can be skipped. Say so once at the start ("skip anything you do not know or do not care about"). A skipped question becomes your stated assumption in the summary, never a silent default, and missing content becomes a labelled placeholder.
-- Ask in the owner's language. Use their words back to them.
-- If the owner already answered something (in the request, in a `DESIGN.md`, in files they shared), do not ask it again; confirm it in the summary.
+- Ask in the user's language. Use their words back to them.
+- If the user already answered something (in the request, in a `DESIGN.md`, in files they shared), do not ask it again; confirm it in the summary.
 
 **What to cover**
 1. **What they are building:** a link-in-bio page (Linktree-style), a landing page, a portfolio, a small business site, a personal page, or something else. One page or several.
@@ -69,24 +69,38 @@ Right after this skill is installed or loaded for a new project, and before desi
 9. **Constraints:** hosting, framework or plain HTML, domain, deadline, budget if relevant.
 10. **Motion:** whether animation is welcome, and how much. The default stays restrained (section 2.3).
 
-**Output:** a short summary of the answers back to the owner, in their language: what is being built, the goal and main action, audience, assets received, taste and mood, language, the content they will supply and the slots that will be placeholders, constraints, motion, and every assumption you made for a skipped question. Ask them to correct it. Then go on to section 2.1 and offer 2 to 3 visual directions.
+**Output:** a short summary of the answers back to the user, in their language: what is being built, the goal and main action, audience, assets received, taste and mood, language, the content they will supply and the slots that will be placeholders, constraints, motion, and every assumption you made for a skipped question. Ask them to correct it. Then go on to section 2.1 and offer 2 to 3 visual directions.
+
+**If the user says "just build it", skips the interview, or does not answer:** do not stall and do not wait for more rounds. Use the visual style of https://row.gymshark.com/ as the default reference, write a short list of the assumptions you made, and start building. The user can correct it later. If the user gave a reference, brand material or taste of their own, that wins over this default. In this case, do not wait for the user to confirm the summary or to pick one of the 2 to 3 directions in section 2.1: the default reference is the direction. Offer the 2 to 3 directions only when the user is answering.
+
+- **Style only.** Take only the visual style: layout, type treatment, colour use, imagery style, spacing, navigation and CTA style. Never copy Gymshark's logo, name, photos, product images, copy or trademarks. The page carries the client's own name, content and assets.
+- **The style, as observed on the home page on 14 December 2026** (desktop at 1440px and mobile at 390px):
+  - *Layout:* a white page with a full-width photo hero. The hero text sits at the bottom left, aligned left. Below it come product rows in horizontal carousels, a pair of large image tiles side by side, a row of four tall image tiles, columns of links, a text block, and a multi-column footer. On mobile the product rows show about two cards at a time and the tile pair stacks.
+  - *Type:* a heavy, condensed, uppercase display face for the big hero headline (about 48px on desktop, about 32px on mobile), set in white over the photo. Section titles are small, uppercase and bold. Body text, product names and navigation are a plain sans-serif at about 14px. Secondary lines (fit, colour) are grey.
+  - *Colour:* mostly white, near-black and grey. The photographs carry the colour. There is no bright accent colour in the interface.
+  - *Imagery:* large editorial and lifestyle photographs in the hero and tiles. Product photos are portrait crops on a plain light warm-grey studio background, with a small heart icon in a corner.
+  - *Spacing:* generous white space between sections, small even gaps between product cards, and side padding of about 40px on desktop and about 16px on mobile.
+  - *Navigation:* a thin announcement strip at the top. On desktop the header has category links on the left, the logo in the centre, and a search field with icons on the right. On mobile it has a menu icon and a search icon on the left, the logo in the centre, and account and bag icons on the right.
+  - *CTA style:* rectangular buttons with square corners, about 52px tall. On the hero the primary button is solid white with dark text, and the secondary button is transparent with a thin white border and white text. "View all" links are small, grey and underlined.
+- If the hero headline would be long and uppercase, keep it readable: the accessibility floor (section 5) still applies.
+- **Content still comes from the user or the client.** Zero fabrication still applies: anything not supplied stays off the page or becomes a labelled placeholder ("Contoh layout, ganti dengan data asli", translated as needed). List the assumptions in the handover report.
 
 
 ### 2.1 Brief and visual direction
 
-1. **Read what exists first:** a `DESIGN.md` / `design.md` at the project root is a locked design contract and wins over this file's taste rules (never over section 1 or the section 5 floor). Then the owner's own brand material from the interview: logo, photos, colours and fonts they already use (for a shop: shopfront and signage too).
+1. **Read what exists first:** a `DESIGN.md` / `design.md` at the project root is a locked design contract and wins over this file's taste rules (never over section 1 or the section 5 floor). Then the client's own brand material from the interview: logo, photos, colours and fonts they already use (for a local business: shopfront and signage too).
 2. **Write the brief** (CEO pass, 3 lines): who the site is for, the one action a visitor should take (from the interview: follow, buy, book, message, call, get directions), and what success looks like. Note budget and deadline if known.
-3. **Fact sheet:** list every verified fact with its source (for a business: name, branches, address, hours, contact, booking link, maps links, services and prices, team, rating and real reviews, history, photos; for a person: name, role, bio, links, work samples, contact). Mark each missing one "Belum tersedia" ("Not yet available"). Everything not on this sheet stays off the page or becomes a labelled placeholder.
-4. **Material inventory**, one line each: *real* (facts and assets you have), *pictures* (what the page will show and where each comes from), *absent* (proof you will not have: reviews, logos, metrics). The page's shape follows the material: a business with strong photos leads with photos; one without leads with type and verified facts.
-5. **Visual direction.** Decide, each with a one-line reason tied to this business:
-   - **Reference:** one real site, brand, photo or material of the shop whose design language you follow. A real reference does more than every other rule.
-   - **Colour:** sampled from something concrete (the logo, the shopfront, the chairs, the street, the client's photos). Not a framework default, not cream, not the second-order defaults in section 3.2.
+3. **Fact sheet:** list every verified fact with its source (for a local business: name, branches, address, hours, contact, booking link, maps links, services and prices, team, rating and real reviews, history, photos; for a person: name, role, bio, links, work samples, contact). Mark each missing one "Belum tersedia" ("Not yet available"). Everything not on this sheet stays off the page or becomes a labelled placeholder.
+4. **Material inventory**, one line each: *real* (facts and assets you have), *pictures* (what the page will show and where each comes from), *absent* (proof you will not have: reviews, logos, metrics). The page's shape follows the material: a client with strong photos leads with photos; one without leads with type and verified facts.
+5. **Visual direction.** Decide, each with a one-line reason tied to this client:
+   - **Reference:** one real site, brand, photo or material of the client whose design language you follow. If the interview fallback in section 2.0 applied, this is the visual style of https://row.gymshark.com/, style only. A real reference does more than every other rule.
+   - **Colour:** sampled from something concrete (the logo, the client's photos, and for a local business the shopfront, the chairs or the street). Not a framework default, not cream, not the second-order defaults in section 3.2.
    - **Type:** a face or pairing chosen for the character, with a reason. Not the autopilot list in section 3.1.
    - **Layout intent:** what the page is for and what the visitor does first; the structure follows from that, not from a template.
    - **Character:** two or three concrete words ("calm, exact, a little warm"). Banned: clean, modern, sleek, minimal, premium.
    - **Signature:** one memorable, justified move: the strongest real thing shown at its best (the photo that is the place, the price list set big because it is the offer). One, not five.
    - **Suppressed defaults:** three tempting clichés you are rejecting for this brief.
-6. **Offer 2 to 3 genuinely different directions** after the interview, unless the owner already fixed one. Vary the visual carrier, first-screen silhouette, type treatment, colour logic, section rhythm and motion, not just colour. Include one restrained option. Recommend one with reasons. If you must proceed without an answer, state the chosen direction in one line and keep it easy to override. **Mirror test:** would a neighbouring business in the same category get this exact page? If yes, change one decision and say which.
+6. **Offer 2 to 3 genuinely different directions** after the interview, unless the user already fixed one. Vary the visual carrier, first-screen silhouette, type treatment, colour logic, section rhythm and motion, not just colour. Include one restrained option. Recommend one with reasons. If you must proceed without an answer, state the chosen direction in one line and keep it easy to override. **Mirror test:** would another client in the same category get this exact page? If yes, change one decision and say which.
 7. **Design Read**, one line before building: "Reading this as: <page kind> for <audience>, in a <visual language> style, energy/rhythm/motion <1-3 each>." (1 calm, 2 balanced, 3 bold.)
 8. Do not reuse the previous project's look by habit. Each client gets its own direction.
 
@@ -106,13 +120,13 @@ Define the smallest token set that does the job, all at `:root`, before writing 
 ### 2.3 Build
 
 **Page structure.** Use only the sections the verified content supports, and order them by what the visitor needs to decide. Other kinds of site follow the same principles (one primary action, verified content only, no filler sections):
-- **Link-in-bio page:** identity (name, photo or logo, one plain line), then the owner's links in the order of their priority, the primary one first and visually distinct. Nothing else unless the owner supplied it.
-- **Portfolio:** the work itself first, each piece with what it is and the owner's role, then how to get in touch.
-- **Landing page for a product, offer or event:** what it is, for whom, the main action, then only the supporting facts the owner supplied.
+- **Link-in-bio page:** identity (name, photo or logo, one plain line), then the client's links in the order of their priority, the primary one first and visually distinct. Nothing else unless the client supplied it.
+- **Portfolio:** the work itself first, each piece with what it is and the client's role, then how to get in touch.
+- **Landing page for a product, offer or event:** what it is, for whom, the main action, then only the supporting facts the client supplied, then a final "Contact us" section. It shows only the contact channels the client actually supplied (for example email, phone, WhatsApp, social links, or a contact form, which is not wired and shows no success state until an endpoint exists). If no contact details were supplied, omit the section or use a labelled placeholder.
 
-**Local business page**, the common case this standard grew from:
+**Local business sites: page structure.** Use this list only when the site is for a local business (barbershop, cafe, clinic, shop), or when the client's goal needs it. It is the common case this standard grew from:
 1. Hero: the business name and category or place, one plain sentence, one primary action and at most one secondary. Headline, sentence and primary action visible at 1280x800 without scrolling. Short headline (about seven words or fewer). No pill above it.
-2. Services and prices (only verified prices; otherwise a labelled placeholder or "ask via WhatsApp").
+2. Services and prices (only verified prices; otherwise a labelled placeholder or "ask via WhatsApp" if the client has WhatsApp).
 3. The place / story (verified facts only).
 4. Process or booking steps, numbered only if it is a real sequence.
 5. Team (verified names and roles only; omit if missing).
@@ -124,10 +138,11 @@ A pitch-demo version may add a thin dismissible "concept" banner at the top (sta
 
 **Build rules**
 - Mobile-first. Every multi-column block collapses to one column at 640px or below; splits stack text first.
-- **Hero:** a real photograph of the place or work, or the product itself, given at least half the width in an asymmetric split, or a full-bleed scene with text on its calm area. Centered stacks only for a short hero with no visual. Long headlines align left. No dead empty band: the hero fills its screen and only its screen.
+- **Hero (local business sites):** a real photograph of the place or work, or the product itself, given at least half the width in an asymmetric split, or a full-bleed scene with text on its calm area.
+- **Hero (every site):** No dead empty band: the hero fills its screen and only its screen. Centred hero and stack layouts are allowed when they fit the page.
 - **Navigation:** logo, the real section links, one button. Header can be transparent over the hero and turn solid after it. On small screens, one menu button opening a full-screen menu. Nav and button labels never wrap at 360px (`white-space: nowrap` plus size-to-fit).
-- **Sticky mobile action bar** (at 768px and below, about 72 to 76px tall): the primary action plus WhatsApp or Maps. Add bottom padding to the footer so it never covers content, and make sure it never collides with the AI label or other fixed elements.
-- **Lightbox:** native `<dialog>` with `showModal()`, closes by button, backdrop click and Escape, returns focus to the opener, keyboard reachable.
+- **Sticky mobile action bar (local business sites, or when the client's goal is a booking, a WhatsApp chat, a call or a visit)** (at 768px and below, about 72 to 76px tall): the primary action plus WhatsApp or Maps. Add bottom padding to the footer so it never covers content, and make sure it never collides with the AI label or other fixed elements.
+- **Lightbox (only when the page has a gallery):** native `<dialog>` with `showModal()`, closes by button, backdrop click and Escape, returns focus to the opener, keyboard reachable.
 - **Images:** every `<img>`/`<video>` has `width`/`height` or `aspect-ratio`; the hero image is an `<img>` in the HTML with `fetchpriority="high"`, never lazy; everything below the fold lazy. Compressed files. Crops keep faces and the subject. Autoplay video is `muted loop playsinline` with a poster. Every content image has alt text; decoration has `alt=""` and decorative SVG/canvas gets `aria-hidden="true"`.
 - **Forms:** visible labels (never placeholder-as-label), right `type` and `autocomplete`, errors beside the field, entered data kept after an error, no success state until the form is really wired (leave the endpoint empty and say so).
 - **Controls:** `<button>` for actions, `<a href>` for navigation; all states (default, hover, focus-visible, active, disabled, loading where relevant); `cursor: pointer` on enabled controls; control height about 44 to 52px on marketing pages; tap targets 44px with 8px between them.
@@ -148,7 +163,7 @@ A pitch-demo version may add a thin dismissible "concept" banner at the top (sta
 ### 2.4 Copy pass
 
 Write the copy before the layout is final (headline length decides its size). Then edit every visible string:
-- The h1 names the business and what it sells or where it is; one hard fact on the first screen.
+- (Local business sites) The h1 names the business and what it sells or where it is; one hard fact on the first screen. On other sites the h1 names the client or the page and what it offers, using only supplied facts.
 - Every heading carries a noun and labels its content. Buttons are a verb and an object ("Book a cut", "Chat on WhatsApp", "Get directions").
 - Cut first; rewrite only with facts already on the fact sheet. Never add a number, benefit, feature or claim you cannot point to.
 - Apply the copy rules in section 3.7, then read every string aloud. Where you stumble, shorten. Where it says nothing new, cut.
@@ -159,25 +174,25 @@ Write the copy before the layout is final (headline length decides its size). Th
 Play each role in turn; each pass has an output.
 1. **CEO (goal):** does the page drive the one action from section 2.1? Is the main action visible on every screen size?
 2. **Research (facts):** every fact on the page traced to the fact sheet; anything unverifiable removed or labelled.
-3. **Designer (structure and craft):** sections ordered by the visitor's decision, not a template; one focal point per screen; the 20-sign count; the anti-slop judgment: *justified* (every decision traces to the business), *coherent* (type, colour, layout, motion tell one story), *specific* (cover the logo: could this be any other shop's page? then push the direction harder), *restrained* (one memorable move), *structurally distinct*, *complete*.
+3. **Designer (structure and craft):** sections ordered by the visitor's decision, not a template; one focal point per screen; the 20-sign count; the anti-slop judgment: *justified* (every decision traces to the business), *coherent* (type, colour, layout, motion tell one story), *specific* (cover the logo: could this be any other client's page? then push the direction harder), *restrained* (one memorable move), *structurally distinct*, *complete*.
 4. **Programmer (build):** mobile-first, compressed images, working `tel:`, `wa.me` and map links, no console errors, tokens only, semantic HTML.
 5. **Tester (QA):** open at mobile and desktop widths, tap every link and button one by one and record the result, check load speed, spelling, and that nothing claims what is not true.
-6. **Client reviewer (pitch):** read it as the owner: is it clearly theirs, clearly a concept where it is one, and easy to say yes to? Any outreach uses only verified issues, a soft close that invites the owner to look or get in touch, and never belittles their current site.
+6. **Client reviewer (pitch):** read it as the client: is it clearly theirs, clearly a concept where it is one, and easy to say yes to? Any outreach uses only verified issues, a soft close that invites the client to look or get in touch, and never belittles their current site.
 
 ### 2.6 Pre-deploy gate
 
 All must pass before publishing or handing over:
-1. **Viewports 390, 820 and 1440px** (add 320 and 1920 for overflow and capping): zero horizontal overflow (`document.documentElement.scrollWidth <= window.innerWidth`), nothing colliding (header, sticky bar, AI label, text on text), nav on one row, no label wrapping, every section readable.
+1. **Viewports 390, 820 and 1440px** (add 320 and 1920 for overflow and capping): zero horizontal overflow (`document.documentElement.scrollWidth <= window.innerWidth`), nothing colliding (header, sticky bar if any, AI label, text on text), nav on one row, no label wrapping, every section readable.
 2. **Motion:** every once-only animation finished and not resetting on scroll up and down; reduced-motion run shows everything; a fly-through (if any) has no blank frames and a clean hand-off.
 3. **Function:** lightbox, concept banner (if any), menu, forms and every CTA, WhatsApp, phone and maps link verified working.
 4. **Floor:** section 5 checks pass, with contrast pairs listed with their ratios.
 5. **20 signs:** manual count written down (which signs, and why any kept one is deliberate). 0 to 2.
-6. **Scanners** (section 6) run where Node or Python is available; triage every finding: fix it, or keep it with a one-line reason using the tool's ignore comment.
+6. **Scanners** (section 6) run where you can run commands and Node or Python is available; triage every finding: fix it, or keep it with a one-line reason using the tool's ignore comment. If you cannot run them, do the manual checks and say in the report that the scanners were not run.
 7. **Report:** what changed, checks run and results, viewports inspected, manual sign count, scanner summary lines, open issues, every placeholder and every slot the client must fill, every stand-in or AI visual. Never claim a pass that was not checked.
 
 ### 2.7 Eye check
 
-Scanners read code, not taste. After they pass, look at screenshots at 390, 820 and 1440 yourself, mobile and desktop side by side: awkward photo crops, text cut off or under another element, buttons cramped or misaligned, uneven edges, dead empty bands, anything that looks staggered or accidental, and any claim not on the fact sheet. Signs 5, 7, 8, 16, 18 and 20 can only be judged by eye and by reading. Budget: one batched look, one batch of fixes, one confirming look; then stop polishing.
+Scanners read code, not taste. After they pass, look at screenshots at 390, 820 and 1440 yourself, mobile and desktop side by side: awkward photo crops, text cut off or under another element, buttons cramped or misaligned, uneven edges, dead empty bands, anything that looks staggered or accidental, and any claim not on the fact sheet. Signs 5, 7, 8, 16, 18 and 20 can only be judged by eye and by reading. If you cannot take screenshots or open the page at those widths, ask the user to open it at mobile and desktop widths and send screenshots, or say in the report that the eye check was not done. Never claim it passed. Budget: one batched look, one batch of fixes, one confirming look; then stop polishing.
 
 ## 3. Anti-slop catalogue
 
@@ -211,7 +226,7 @@ A pattern here is a problem when it is a default nobody chose. If the client's v
 - Alternating colour bands with no content reason, more than one gradient section → bands only where the content changes.
 
 ### 3.3 Layout and structure
-- Centered hero, three equal icon cards, stats strip, testimonials, CTA, four-column footer → structure from this business's content and the visitor's decision.
+- Three equal icon cards, stats strip, testimonials, CTA, four-column footer as a default template → structure from this client's content and the visitor's decision. A centred hero is not a problem by itself.
 - Three cards because the brief had three bullets; six identical feature tiles → a list, a split, alternating rows, one featured item.
 - Everything in a card; cards inside cards; every section in the same rounded box → group with space, headings and rules; one containment layer.
 - Every section the same rhythm (centred title, subtitle, card grid) and the same gap → vary composition, density and spacing deliberately.
@@ -219,7 +234,7 @@ A pattern here is a problem when it is a default nobody chose. If the client's v
 - A big number as the hero, metric strips, pricing trios with a "Most popular" ring, a "Trusted by" logo bar → only real, sourced proof, where it helps the decision.
 - A generic "How it works" in three round-icon steps → the real process, however many steps it has.
 - An email sign-up band as the last section → end on what the visitor came to do (book, chat, visit).
-- Hero with everything on one centred axis, or a dead band above the fold → break one alignment, grow the visual, no filler copy.
+- A dead band above the fold → grow the visual, no filler copy.
 - Thin sections; section headings under about 40px at 1440 → widen the body, add a visual, or merge.
 - Photographs covering more than about a third of the page below the hero; two photo-led sections in a row → keep the strongest pictures, set big; carry the rest with type and facts.
 - More than five empty image slots on one page → set that content in type (names, facts in a list).
@@ -309,7 +324,7 @@ None of these is bad alone; the pile-up screams AI. Count the hits on the finish
 | 17 | Made-up stats | Only supplied or verified numbers, with what they count. Otherwise omit or use the placeholder label. |
 | 18 | Two-word sentences | Normal sentences. One short sentence for emphasis is fine; a run of them is a hit. |
 | 19 | Sections fading on scroll | Content shown by default. At most one subtle reveal, respecting reduced motion. |
-| 20 | Dithering | No dithered images, gradients or textures as decoration. Only if the owner or client explicitly asks, and then it counts as a deliberate hit. |
+| 20 | Dithering | No dithered images, gradients or textures as decoration. Only if the user or client explicitly asks, and then it counts as a deliberate hit. |
 
 **Before building:** check the plan against all 20 (palette, headline face and style, hero, section plan, content, decoration). **Before deploying:** look at the rendered page on desktop and phone, tick each sign, write the count and reasons, fix until 0 to 2, then run the scanners. A clean scan never replaces the manual count.
 
@@ -332,7 +347,7 @@ Compute; do not round (4.49:1 fails). Must be fixed before deploy:
 
 ## 6. Optional scanners
 
-Run these on the built page (an HTML file or the project folder) before deploy, where Node 18+ or Python 3 is available. They catch code-visible tells only. A hit is a lead to check in context, not proof; a clean run is not a pass. Keep deliberate choices with each tool's ignore comment and a reason.
+Run these on the built page (an HTML file or the project folder) before deploy, where you can run shell commands and Node 18+ or Python 3 is available. If you cannot run commands, skip this section, do the manual checks in sections 4 and 5, and say in the report that the scanners were not run. They catch code-visible tells only. A hit is a lead to check in context, not proof; a clean run is not a pass. Keep deliberate choices with each tool's ignore comment and a reason.
 
 ```bash
 # 1. Impeccable detector (slop and quality rules: low-contrast, tiny-text, cramped-padding, broken-image...)
@@ -373,7 +388,7 @@ cd ux-skill && python3 -m engine.cli.main --no-pretty lint --no-log /absolute/pa
 
 ## 7. Conflicts resolved
 
-Precedence: section 1 non-negotiables and the section 5 floor, then the owner's explicit request and a project `DESIGN.md`, then the client's verified brand, then the 20-sign checklist, then all other rules here. Each conflict between sources, decided once:
+Precedence: section 1 non-negotiables and the section 5 floor, then the user's explicit request (acting for the client) and a project `DESIGN.md`, then the client's verified brand, then the 20-sign checklist, then all other rules here. Each conflict between sources, decided once:
 
 1. **Pill above the h1:** one source allowed "a pill above the h1". Not allowed (sign 15).
 2. **Instrument Serif headlines:** one source suggested Instrument Serif (or Fraunces) for headlines. Not allowed unless the client's own brand uses it (sign 12).
@@ -381,7 +396,7 @@ Precedence: section 1 non-negotiables and the section 5 floor, then the owner's 
 4. **Eyebrows:** one source said eyebrows are tracked capitals; others ban every eyebrow. No eyebrows by default, never tracked caps; one label that adds information is allowed (sign 3).
 5. **Warm off-white canvas:** one source recommended a warm off-white page. Only as a deliberate brand choice (sign 4).
 6. **Plausible mock data:** two sources allowed plausible stand-in names and numbers in mocks and previews. Not allowed: verified data or the labelled placeholder only.
-7. **Assumed hours and prices:** one source allowed plausible hours and prices marked as assumed, phone numbers in a non-real format and `.example` contacts. Not allowed: show the verified contact details the business publishes, or a labelled placeholder.
+7. **Assumed hours and prices:** one source allowed plausible hours and prices marked as assumed, phone numbers in a non-real format and `.example` contacts. Not allowed: show the verified contact details the client publishes, or a labelled placeholder.
 8. **No captions or placeholder labels on visuals:** one source banned any caption under an image and any visible placeholder label. The honesty labels ("Ilustrasi konsep (AI), bukan foto asli", "Contoh layout, ganti dengan data asli", or their translations) always stay; other explanatory captions stay out.
 9. **Stand-in photos:** some sources fill missing photos with stock or library stand-ins. Allowed only labelled and credited as stand-ins, never presented as the client's place, people or work; prefer asking for the client's photos.
 10. **Build-in animations on every section:** the earlier house standard animated every section (per-character label type-in, word-by-word headings, count-up numbers). Now: content visible by default, one hero entrance, at most one or two once-only moments, no count-up, no type-in (sign 19).

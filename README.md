@@ -23,41 +23,41 @@ On top of that, it carries a merged set of rules against generic AI-looking desi
 
 ## How it works
 
-1. **Interview.** Before designing anything, the agent asks you short rounds of questions: what you are building, the goal and main action, the audience, the brand assets you have, sites you like and dislike, mood, language, the real content you can supply, constraints, and whether motion is welcome. You can skip any question. It then summarises your answers back to you.
-2. **Brief and visual direction.** It offers 2 to 3 different directions with reasons, and you pick one.
+1. **Interview.** Before designing anything, the agent asks the user short rounds of questions: what you are building, the goal and main action, the audience, the brand assets you have, sites you like and dislike, mood, language, the real content you can supply, constraints, and whether motion is welcome. Any question can be skipped. It then summarises the answers back to the user. If the user says "just build it", skips the interview, or does not answer, the agent does not stall: it uses the visual style of [Gymshark](https://row.gymshark.com/) as the default reference (style only, never Gymshark's logo, name, photos, product images, copy or trademarks), writes down its assumptions, and starts building. The user can correct it later.
+2. **Brief and visual direction.** It offers 2 to 3 different directions with reasons, and the user picks one.
 3. **Design system, build and copy.** One small set of tokens, a mobile-first build, and plain copy with no invented claims.
 4. **Review.** Role passes (CEO, research, designer, programmer, tester, client reviewer) and a manual count of the 20 signs.
 5. **Pre-deploy gate and eye check.** Viewports at 390, 820 and 1440px, the accessibility floor, the optional scanners, and a look at the screenshots.
 
-## Who it is for
+## Use with any agent
 
-Any AI agent that reads instruction files or accepts pasted instructions, for example:
+KESTREL is agent-agnostic. Any AI agent that reads instruction files or accepts pasted instructions can use it, for example Claude Code, Cursor, Codex, Grok Bot, Antigravity, Hermes Agent, Gemini CLI, Windsurf or ChatGPT. Each agent follows instructions in its own way, so review what yours builds.
 
-- Claude Code
-- Cursor
-- Codex
-- Grok Bot
-- ChatGPT
-- Antigravity
+Clone the repository and point your agent at it:
 
-Each agent follows instructions in its own way, so review what yours builds.
+```bash
+git clone https://github.com/lauhatulism/KESTREL
+```
 
-## Install
+Where to put the file:
 
-Pick the one that fits your agent.
+- **Agents that read skills (`SKILL.md`):** copy `SKILL.md` into a skill folder. In Claude Code, for example, that is `.claude/skills/kestrel/SKILL.md` in a project or `~/.claude/skills/kestrel/SKILL.md` for every project.
+- **Agents that read `AGENTS.md`:** copy `AGENTS.md` to the root of your project. Codex reads `AGENTS.md`, and so do Claude Code (when the project has no `CLAUDE.md`), Windsurf and GitHub Copilot.
+- **Claude Code:** `CLAUDE.md` at the project root. Copy `AGENTS.md` there, or add a line that imports it.
+- **Gemini CLI:** `GEMINI.md`. Copy `AGENTS.md` to `GEMINI.md`, or list `AGENTS.md` in the `context.fileName` setting.
+- **Windsurf:** `AGENTS.md` at the project root, or a rule file in `.windsurf/rules`.
+- **Cursor:** put the instructions where Cursor reads rules for your project, or paste them as project instructions.
+- **Any other agent, or any chat assistant:** paste the whole of `AGENTS.md` into the chat, the system prompt or the project instructions.
 
-- **Clone the repository** and point your agent at it:
+The file conventions above were checked against the documentation of Claude Code, Codex, Gemini CLI, Windsurf and GitHub Copilot on 14 December 2026. If your agent uses a different file, paste the text as instructions.
 
-  ```bash
-  git clone https://github.com/lauhatulism/KESTREL
-  ```
+## Terms
 
-- **Claude Code and other tools that read `SKILL.md`:** copy `SKILL.md` into a skill folder, for example `.claude/skills/kestrel/SKILL.md` in a project or `~/.claude/skills/kestrel/SKILL.md` for every project.
-- **Codex, Cursor and other tools that read `AGENTS.md`:** copy `AGENTS.md` to the root of your project.
-- **Cursor rules or `CLAUDE.md`:** copy `AGENTS.md` to the project root and rename it `.cursorrules` or `CLAUDE.md`.
-- **ChatGPT, Grok Bot or any chat assistant:** paste the whole of `AGENTS.md` into the chat or into the project instructions.
+- **Author:** Zeya (@lauhatulism), who made this skill. The word is used only for credit.
+- **User:** the person using this skill through their AI agent.
+- **Client:** the person or business the site is for. The client may be the user themself.
 
-**Make it yours:** the first line of the skill names the owner as Zeya. Replace "Zeya" with your own name there. The rest of the file says "the owner".
+When a rule needs approval, a waiver or a choice, the user decides, acting for the client.
 
 ## What's inside
 
@@ -77,9 +77,9 @@ Sections of the skill:
 
 | Section | Covers |
 |---|---|
-| 0. How to use this file | Where to put it, order of work, the honesty labels |
+| 0. How to use this file | Where to put it, order of work, local business scope, the honesty labels |
 | 1. Non-negotiables | Zero fabrication, honest placeholders and visuals, brief first, working controls |
-| 2. Workflow | 2.0 Interview, 2.1 brief and visual direction, 2.2 design system, 2.3 build, 2.4 copy pass, 2.5 role-pass review, 2.6 pre-deploy gate, 2.7 eye check |
+| 2. Workflow | 2.0 Interview (with the fallback for "just build it"), 2.1 brief and visual direction, 2.2 design system, 2.3 build, 2.4 copy pass, 2.5 role-pass review, 2.6 pre-deploy gate, 2.7 eye check |
 | 3. Anti-slop catalogue | Typography, colour, layout, components, imagery, motion, copy, data and proof |
 | 4. The 20-sign checklist | Each sign and what to do instead |
 | 5. Accessibility and quality floor | Contrast, text size, focus, targets, zoom, reduced motion, responsive checks |
