@@ -326,7 +326,7 @@ None of these is bad alone; the pile-up screams AI. Count the hits on the finish
 | 10 | Pulsing green dots | A dot only for real live status, not animated forever. |
 | 11 | Blurry glows behind the hero | Plain background, a real photo, or the product itself. |
 | 12 | Instrument Serif | A typeface chosen for this business, with a reason. Instrument Serif only if the client's brand uses it. |
-| 13 | Colored left borders | Remove decorative side stripes. A stripe marking a real state (alert, error) can stay. |
+| 13 | Coloured left borders | Remove decorative side stripes. A stripe marking a real state (alert, error) can stay. |
 | 14 | Three icon cards in a row | Vary the layout (list, split, alternating rows, one featured item) or drop the icons. |
 | 15 | Pills above the headline | Start with the headline. Fold the pill's text into the headline or subline if it matters. |
 | 16 | The word "real" | Cut "real" as filler ("real results", "real people", "the real deal"). Literal, needed uses (real-time) are not hits. |
@@ -384,7 +384,7 @@ node avoid-ai-design/scripts/detect.mjs path/to/site-folder        # add --json;
 # exit 2 = at least one P0/P1 finding; six or more distinct tells in one file reads as a template
 # waive: a comment containing avoid-ai-design-ignore: <ID>
 
-# 5. devibe scanner from unslop-ui (JCarterJohnson/vibecoded-design-tells), Python stdlib only
+# 5. devibe scanner from the unslop-ui skill in JCarterJohnson/vibecoded-design-tells, Python stdlib only
 git clone https://github.com/JCarterJohnson/vibecoded-design-tells
 python3 vibecoded-design-tells/skill/scripts/devibe_scan.py path/to/site-folder --json   # or --severity high
 # exit code = number of high-severity findings; a line containing the comment unslop-ignore is skipped
