@@ -5,7 +5,7 @@ type: software
 version: "1.0.0"
 date-released: "2026-12-14"
 authors:
-  - name: Zeya
+  - name: Lauhatulism
     alias: Lauhatulism
     website: "https://github.com/lauhatulism"
 repository-code: "https://github.com/lauhatulism/KESTREL"

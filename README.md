@@ -23,7 +23,7 @@ On top of that, it carries a merged set of rules against generic AI-looking desi
 
 ## How it works
 
-1. **Interview.** Before designing anything, the agent asks the user short rounds of questions: what you are building, the goal and main action, the audience, the brand assets you have, sites you like and dislike, mood, language, the real content you can supply, constraints, and whether motion is welcome. Any question can be skipped. It then summarises the answers back to the user and gives four choices: build it now, adjust (small tweaks), change (a bigger change of direction), or find references first. If the user does not answer the choice, or says "just build it", skips the interview, or does not answer, the agent does not stall: it uses the visual style of [Gymshark](https://row.gymshark.com/) as the default reference (style only, never Gymshark's logo, name, photos, product images, copy or trademarks), writes down its assumptions, and starts building. The user can correct it later.
+1. **Interview.** Before designing anything, the agent asks the user short rounds of questions: what you are building, the goal and main action, the audience, the brand assets you have, sites you like and dislike, mood, language, the real content you can supply, constraints, and whether motion is welcome. Any question can be skipped. It then summarises the answers back to the user and gives four choices: build it now, adjust (small tweaks), change (a bigger change of direction), or find references first. If the user says "just build it", skips the interview, or does not answer (including not answering the choice), the agent does not stall: it uses the visual style of [Gymshark](https://row.gymshark.com/) as the default reference (style only, never Gymshark's logo, name, photos, product images, copy or trademarks), writes down its assumptions, and starts building. The user can correct it later.
 2. **Brief and visual direction.** If the user chose to build it now or adjust, the agent picks the visual direction that best fits the summary and states it. If the user chose to find references first, the agent shows 2 to 3 different directions based on the references, then the summary and the four choices again.
 3. **Design system, build and copy.** One small set of tokens, a mobile-first build, and plain copy with no invented claims.
 4. **Review.** Role passes (CEO, research, designer, programmer, tester, client reviewer) and a manual count of the 20 signs.
@@ -63,7 +63,7 @@ When a rule needs approval, a waiver or a choice, the user decides, acting for t
 
 | File | What it is |
 |---|---|
-| [`README.md`](README.md) | This file: what KESTREL is, how to install it, credits and licence. |
+| [`README.md`](README.md) | This file: what KESTREL is, how to use it with any agent, credits and licence. |
 | [`SKILL.md`](SKILL.md) | The skill, with frontmatter. The single source of truth. |
 | [`AGENTS.md`](AGENTS.md) | The same text without frontmatter, generated from `SKILL.md`. |
 | [`scripts/build-agents.sh`](scripts/build-agents.sh) | Regenerates `AGENTS.md` from `SKILL.md`. |
@@ -124,7 +124,7 @@ The KESTREL text and script are released under the [MIT License](LICENSE). The p
 
 If you use or adapt KESTREL, please credit it. See [CITATION.cff](CITATION.cff), or:
 
-Zeya (Lauhatulism). (2026). *KESTREL* [Computer software]. https://github.com/lauhatulism/KESTREL
+Lauhatulism. (2026). *KESTREL* [Computer software]. https://github.com/lauhatulism/KESTREL
 
 ---
 
