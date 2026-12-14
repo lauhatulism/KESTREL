@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or adapt KESTREL, please credit it like this."
+title: "KESTREL"
+type: software
+version: "1.0.0"
+date-released: "2026-12-14"
+authors:
+  - name: Zeya
+    alias: Lauhatulism
+    website: "https://github.com/lauhatulism"
+repository-code: "https://github.com/lauhatulism/KESTREL"
+url: "https://github.com/lauhatulism/KESTREL"
+license: MIT
+abstract: "KESTREL (Knowledge Entity with Sharp Thinking and Relentless ExceLlence) is a web designer skill for AI agents. It interviews the user first, then builds link-in-bio pages, landing pages, portfolios, small business sites or personal pages with zero fabricated data, labelled placeholders and labelled AI visuals. Parts adapted from heydamir/unslop remain under CC BY 4.0."
+keywords:
+  - web-design
+  - ai-agent
+  - skill
+  - landing-page
+  - link-in-bio
+  - portfolio
+  - kestrel
