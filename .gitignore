@@ -32,3 +32,10 @@ venv/
 .cache/
 tmp/
 temp/
+
+# Starter: large renders, builds and screenshots
+starter/raw/
+starter/dist/
+starter/shots/
+starter/*.html
+!starter/index.html

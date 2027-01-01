@@ -1,0 +1,33 @@
+// Every text of the page: [English, Indonesian]. The pottery is made up, so there is no name, address, price or review here.
+// On a client's page each fact needs a source; what has no source stays off the page.
+export default {
+  skip: ['Skip the film', 'Lewati film'],
+  strip: ['KESTREL example page. This pottery is made up.', 'Halaman contoh KESTREL. Studio keramik ini hanya rekaan.'],
+  mark: ['The pottery', 'Studio keramik'],
+  navGlaze: ['Glazes', 'Glasir'], navFire: ['Firing', 'Pembakaran'], navOrder: ['Order', 'Pesan'],
+  h1: ['One lump of clay', 'Satu gumpal tanah liat'], h1a: ['One', 'Satu'], h1b: ['lump', 'gumpal'], h1c: ['of clay', 'tanah liat'],
+  intro: ['Stoneware, thrown by hand. Scroll to turn this vase back into clay, then watch it rise again.', 'Keramik buatan tangan. Gulir untuk mengubah vas ini kembali menjadi tanah liat, lalu lihat ia terbentuk lagi.'],
+  order: ['Order a pot', 'Pesan keramik'], tour: ['Take me on a tour', 'Mulai tur'], tourStop: ['Stop the tour', 'Hentikan tur'], tourGo: ['Continue the tour', 'Lanjutkan tur'],
+  filmAlt: ['A glazed vase sinks back into a lump of clay and is thrown again on the wheel', 'Vas berglasir kembali menjadi segumpal tanah liat, lalu dibentuk lagi di atas roda putar'],
+  label: ['3D illustration, not a real photo', 'Ilustrasi 3D, bukan foto asli'],
+  c1: ['First, the centre', 'Pertama, titik tengah'], c1p: ['The lump is pressed until it turns without a wobble. Nothing else can start before that.', 'Gumpalan ditekan sampai berputar tanpa goyang. Langkah lain baru bisa dimulai setelah itu.'],
+  c2: ['Then, the opening', 'Lalu, dibuka'], c2p: ['Two thumbs go down the middle and leave a floor as thick as a finger.', 'Dua ibu jari menekan ke tengah dan menyisakan dasar setebal satu jari.'],
+  c3: ['The wall climbs', 'Dinding mulai naik'], c3p: ['One hand inside, one outside. Each pull leaves the fine rings you can feel later.', 'Satu tangan di dalam, satu di luar. Setiap tarikan meninggalkan garis halus yang nanti terasa di jari.'],
+  c4: ['Last, the glaze', 'Terakhir, glasir'], c4p: ['Held by the foot and dipped. That is why the foot stays bare.', 'Dipegang pada kakinya, lalu dicelup. Karena itu bagian kaki tetap polos.'],
+  gTitle: ['Dip it in a colour', 'Celupkan ke warna pilihan'], gText: ['Choose a tile. The vase is dipped again, and your choice goes along into the order.', 'Pilih satu warna. Vas akan dicelup ulang, dan pilihan Anda ikut masuk ke pesanan.'],
+  ash: ['Ash', 'Abu'], iron: ['Iron', 'Besi'], sky: ['Sky', 'Langit'], snow: ['Snow', 'Salju'],
+  ashSays: ['Pale green, runny, darker in every ring.', 'Hijau pucat, mudah mengalir, lebih gelap di setiap garis.'], ironSays: ['Red brown, almost black where it is thick.', 'Cokelat merah, hampir hitam di bagian yang tebal.'],
+  skySays: ['Grey blue, like the hour before rain.', 'Biru keabu-abuan, seperti langit menjelang hujan.'], snowSays: ['Warm white. The clay shows through at the rim.', 'Putih hangat. Warna tanah liat tampak di bibir vas.'],
+  fTitle: ['Now heat it', 'Sekarang, bakar'], fText: ['Pull the heat up and look into the kiln.', 'Naikkan suhunya dan lihat ke dalam tungku.'], fLabel: ['Heat in the kiln', 'Suhu tungku'],
+  f0: ['The pot is dry, but water would still turn it back into mud.', 'Keramik sudah kering, tetapi air masih bisa mengubahnya menjadi lumpur.'], f1: ['It begins to glow. From here on it can never be clay again.', 'Mulai membara. Dari sini ia tidak bisa menjadi tanah liat lagi.'],
+  f2: ['Hard now, and still thirsty. This is when a pot is usually glazed.', 'Sudah keras dan masih menyerap air. Biasanya glasir diberikan pada tahap ini.'], f3: ['The glaze has melted to glass and the clay has closed. Done.', 'Glasir meleleh menjadi kaca dan tanah liat menutup rapat. Selesai.'],
+  oTitle: ['Write it into the clay', 'Tuliskan di tanah liat'],
+  slab: ['Hello, my name is {name}. I would like {piece} in the {glaze} glaze, if possible by {date}.', 'Halo, nama saya {name}. Saya ingin memesan {piece} dengan glasir {glaze}, kalau bisa selesai sebelum {date}.'],
+  m1: ['Hello, my name is {name}.', 'Halo, nama saya {name}.'], m2: ['I would like {piece} in the {glaze} glaze.', 'Saya ingin memesan {piece} dengan glasir {glaze}.'], m2b: ['I would like {piece}.', 'Saya ingin memesan {piece}.'], m2c: ['I would like the {glaze} glaze.', 'Saya ingin glasir {glaze}.'], m3: ['If possible by {date}.', 'Kalau bisa selesai sebelum {date}.'],
+  name: ['your name', 'nama Anda'], piece: ['what to make', 'jenis keramik'], glaze: ['glaze', 'glasir'], date: ['date', 'tanggal'],
+  vase: ['a vase', 'vas'], bowl: ['a bowl', 'mangkuk'], cup: ['a cup', 'cangkir'], plate: ['a plate', 'piring'],
+  noName: ['Please write your name first.', 'Tuliskan nama Anda terlebih dahulu.'], send: ['Open WhatsApp with this order', 'Buka WhatsApp dengan pesanan ini'],
+  sendNote: ['Nothing is sent by this page. WhatsApp opens with the text and you choose who gets it.', 'Halaman ini tidak mengirim apa pun. WhatsApp terbuka dengan teksnya dan Anda memilih penerimanya.'],
+  last: ['Back to clay?', 'Kembali ke awal?'], credits: ['The pictures are a 3D illustration, not a real photo. Typefaces: Young Serif and Hanken Grotesk, both under the SIL Open Font License.', 'Gambar adalah ilustrasi 3D, bukan foto asli. Huruf: Young Serif dan Hanken Grotesk, keduanya berlisensi SIL Open Font License.'],
+  madeup: ['Example layout, replace with real data. The heat levels are usual values for stoneware.', 'Contoh layout, ganti dengan data asli. Angka suhu adalah nilai umum untuk stoneware.']
+};

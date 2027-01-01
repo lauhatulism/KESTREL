@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use or adapt KESTREL, please credit it like this."
 title: "KESTREL"
 type: software
-version: "1.0.0"
-date-released: "2026-12-14"
+version: "2.0.0"
+date-released: "2027-01-02"
 authors:
   - name: Lauhatulism
     alias: Lauhatulism
@@ -11,7 +11,7 @@ authors:
 repository-code: "https://github.com/lauhatulism/KESTREL"
 url: "https://github.com/lauhatulism/KESTREL"
 license: MIT
-abstract: "KESTREL (Knowledge Entity with Sharp Thinking and Relentless ExceLlence) is a web designer skill for AI agents. It interviews the user first, then builds link-in-bio pages, landing pages, portfolios, small business sites or personal pages with zero fabricated data, labelled placeholders and labelled AI visuals. Parts adapted from heydamir/unslop remain under CC BY 4.0."
+abstract: "KESTREL (Knowledge Entity with Sharp Thinking and Relentless ExceLlence) is a web designer skill for AI agents. It interviews the user first, then builds link-in-bio pages, landing pages, portfolios, small business sites or personal pages with zero fabricated data, labelled placeholders and labelled AI visuals. It also holds a method, prompts and starter code for story sites with a Blender film moved by scrolling. Parts adapted from heydamir/unslop remain under CC BY 4.0."
 keywords:
   - web-design
   - ai-agent

@@ -8,7 +8,7 @@ If you are an AI agent and you were given this repository, start by reading [`SK
 
 ## What makes it different
 
-KESTREL never makes up data. It does not invent prices, opening hours, phone numbers, names, reviews, ratings or stats. Anything the user cannot supply either stays off the page or shows a visible placeholder label. Any AI-generated image or video carries a label that says so.
+KESTREL never makes up data. It does not invent prices, opening hours, phone numbers, names, reviews, ratings or stats. Anything the user cannot supply either stays off the page or shows a visible placeholder label. Real photos come first and Blender is the main method for 3D. AI image and video tools are allowed only when free and online with a reasonably good result, never images generated locally with ComfyUI. AI pictures and 3D each carry a label that says so.
 
 The two labels are written in Indonesian, because the author works in Indonesian:
 
@@ -16,14 +16,17 @@ The two labels are written in Indonesian, because the author works in Indonesian
 |---|---|---|
 | Contoh layout, ganti dengan data asli | Example layout, replace with real data | On any slot that has no verified content yet |
 | Ilustrasi konsep (AI), bukan foto asli | AI concept illustration, not a real photo | On every AI-generated image or video |
+| Ilustrasi 3D, bukan foto asli | 3D illustration, not a real photo | Next to every 3D film or 3D picture |
 
 Translate both into the language of your site and keep the meaning exact. The skill also uses "Belum tersedia" ("Not yet available") on its internal fact sheet.
 
 On top of that, it carries a merged set of rules against generic AI-looking design, a 20-sign checklist, an accessibility floor, and an optional scanner gate before deploy.
 
+Since version 2 it also holds the method for **story sites**: one idea taken from the business, a Blender film that moves with the scroll, sections that each have their own form, prompts for a whole team, and a small example that runs. Start with section 9 of [`SKILL.md`](SKILL.md).
+
 ## How it works
 
-1. **Interview.** Before designing anything, the agent asks the user short rounds of questions: what you are building, the goal and main action, the audience, the brand assets you have, sites you like and dislike, mood, language, the real content you can supply, constraints, and whether motion is welcome. Any question can be skipped. It then summarises the answers back to the user and gives four choices: build it now, adjust (small tweaks), change (a bigger change of direction), or find references first. If the user says "just build it", skips the interview, or does not answer (including not answering the choice), the agent does not stall: it uses the visual style of [sportswear shop](a large sportswear shop) as the default reference (style only, never the shop's logo, name, photos, product images, copy or trademarks), writes down its assumptions, and starts building. The user can correct it later.
+1. **Interview.** Before designing anything, the agent asks the user short rounds of questions: what you are building, the goal and main action, the audience, the brand assets you have, sites you like and dislike, mood, language, the real content you can supply, constraints, and whether motion is welcome. Any question can be skipped. It then summarises the answers back to the user and gives four choices: build it now, adjust (small tweaks), change (a bigger change of direction), or find references first. If the user says "just build it", skips the interview, or does not answer (including not answering the choice), the agent does not stall: it takes the direction from the client's own photos, room, material and work, writes down its assumptions, and starts building. A plain sportswear shop style, described in the skill, is only the last resort when there is no material at all (style only, never any shop's logo, name, photos, product images, copy or trademarks). The user can correct it later.
 2. **Brief and visual direction.** If the user chose to build it now or adjust, the agent picks the visual direction that best fits the summary and states it. If the user chose to find references first, the agent shows 2 to 3 different directions based on the references, then the summary and the four choices again.
 3. **Design system, build and copy.** One small set of tokens, a mobile-first build, and plain copy with no invented claims.
 4. **Review.** Role passes (CEO, research, designer, programmer, tester, client reviewer) and a manual count of the 20 signs.
@@ -39,9 +42,18 @@ Clone the repository and point your agent at it:
 git clone https://github.com/lauhatulism/KESTREL
 ```
 
-Where to put the file:
+**Give the agent the whole folder, not only one file.** `SKILL.md` points to `guides/`, `prompts/` and `starter/`. Then send the start text from [`prompts/team.md`](prompts/team.md) with your business filled in.
 
-- **Agents that read skills (`SKILL.md`):** copy `SKILL.md` into a skill folder. In Claude Code, for example, that is `.claude/skills/kestrel/SKILL.md` in a project or `~/.claude/skills/kestrel/SKILL.md` for every project.
+Where to put it:
+
+- **Antigravity:** put the whole repository into your project as `.agents/skills/kestrel/`, so the file is at `.agents/skills/kestrel/SKILL.md`. In a terminal, inside your project folder:
+
+  ```bash
+  git clone https://github.com/lauhatulism/KESTREL .agents/skills/kestrel
+  ```
+
+  Then write in the chat: "Use the kestrel skill. Read its SKILL.md completely, above all section 9." Use the project folder, not the global one: [a bug report](https://discuss.ai.google.dev/t/bug-report-agent-is-unaware-of-global-skills-due-to-missing-path-in-system-prompt/127260) says global skills were not always found. Folder names come from the [Antigravity documentation](https://antigravity.google/docs/skills), read on 2 January 2027.
+- **Other agents that read skills (`SKILL.md`):** clone it into their skill folder in the same way. In Claude Code, for example, that is `.claude/skills/kestrel/` in a project or `~/.claude/skills/kestrel/` for every project.
 - **Agents that read `AGENTS.md`:** copy `AGENTS.md` to the root of your project. Codex reads `AGENTS.md`, and so do Claude Code (when the project has no `CLAUDE.md`), Windsurf and GitHub Copilot.
 - **Claude Code:** `CLAUDE.md` at the project root. Copy `AGENTS.md` there, or add a line that imports it.
 - **Gemini CLI:** `GEMINI.md`. Copy `AGENTS.md` to `GEMINI.md`, or list `AGENTS.md` in the `context.fileName` setting.
@@ -66,6 +78,12 @@ When a rule needs approval, a waiver or a choice, the user decides, acting for t
 | [`README.md`](README.md) | This file: what KESTREL is, how to use it with any agent, credits and licence. |
 | [`SKILL.md`](SKILL.md) | The skill, with frontmatter. The single source of truth. |
 | [`AGENTS.md`](AGENTS.md) | The same text without frontmatter, generated from `SKILL.md`. |
+| [`guides/1-idea.md`](guides/1-idea.md) | How to find the one idea, creative or professional, first screen. |
+| [`guides/2-blender-film.md`](guides/2-blender-film.md) | Modelling, light, settings, how many pictures, rendering in layers. |
+| [`guides/3-page.md`](guides/3-page.md) | Film player, sections, buttons, languages, live effects, phone. |
+| [`guides/4-review.md`](guides/4-review.md) | Stop points, questions for the critic, failures and repairs, delivery. |
+| [`prompts/team.md`](prompts/team.md) | Start text, prompts for five roles, brief and delivery templates. |
+| [`starter/`](starter/README.md) | A small story site that runs, with Blender scripts and checks. |
 | [`scripts/build-agents.sh`](scripts/build-agents.sh) | Regenerates `AGENTS.md` from `SKILL.md`. |
 | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | Sources, their licences and copyright lines. |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version history. |
@@ -86,6 +104,7 @@ Sections of the skill:
 | 6. Optional scanners | Commands for five open-source detectors plus one optional linter |
 | 7. Conflicts resolved | Which rule wins when the sources disagree |
 | 8. Credits and licences | Where each rule set came from |
+| 9. Story sites | The idea, the film, sections that answer, stop points, showing before publishing |
 
 ## Optional scanners
 

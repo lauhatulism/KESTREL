@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Example page for the KESTREL starter. The pottery is made up.">
+<meta name="theme-color" content="#eae2d5">
+<title>One lump of clay, a KESTREL example page</title>
+<script>document.documentElement.className = 'js'</script>
+<link rel="icon" href="/img/icon.svg">
+</head>
+<body>
+<a class="skip" href="#glaze" data-t="skip"></a>
+<p class="strip" data-t="strip"></p>
+<header>
+  <a class="mark" href="#top" data-t="mark"></a>
+  <nav aria-label="Page"><a href="#glaze" data-t="navGlaze"></a><a href="#fire" data-t="navFire"></a><a href="#order" data-t="navOrder"></a></nav>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="0" aria-label="English">EN</button><button type="button" data-l="1" aria-label="Bahasa Indonesia">ID</button></div>
+</header>
+<main>
+  <section id="top"><div class="pin">
+    <h1><span class="sr" data-t="h1"></span><span class="behind" aria-hidden="true"><b data-t="h1a"></b><b data-t="h1b"></b></span><span class="front" aria-hidden="true" data-t="h1c"></span></h1>
+    <canvas role="img" data-label="filmAlt"></canvas>
+    <div class="intro"><p data-t="intro"></p><div class="go"><a class="seal" href="#order" data-t="order"></a><button type="button" class="wheel tourgo"><i aria-hidden="true"></i><span data-t="tour"></span></button></div></div>
+    <div class="cap left"><h2 data-t="c1"></h2><p data-t="c1p"></p></div>
+    <div class="cap right"><h2 data-t="c2"></h2><p data-t="c2p"></p></div>
+    <div class="cap left"><h2 data-t="c3"></h2><p data-t="c3p"></p></div>
+    <div class="cap right"><h2 data-t="c4"></h2><p data-t="c4p"></p></div>
+    <small class="label" data-t="label"></small>
+  </div></section>
+
+  <section id="glaze" data-tour="5 3">
+    <figure><img class="pot" src="/img/pot-ash.webp" alt="" width="760" height="800"></figure>
+    <div class="side"><h2 data-t="gTitle"></h2><p data-t="gText"></p><div class="tiles" role="radiogroup" data-label="gTitle"></div><p class="says" aria-live="polite"></p></div>
+  </section>
+
+  <section id="fire" data-tour="5 3">
+    <div class="kiln"><div class="mouth"><img class="bare" src="/img/pot-bare.webp" alt="" width="760" height="800"><div class="glow"></div><img class="done" src="/img/pot-ash.webp" alt="" width="760" height="800"></div></div>
+    <div class="side"><h2 data-t="fTitle"></h2><p data-t="fText"></p>
+      <label for="heat" data-t="fLabel"></label><output for="heat"></output>
+      <input id="heat" type="range" min="20" max="1240" step="10" value="700"><p class="says" aria-live="polite"></p></div>
+  </section>
+
+  <section id="order">
+    <h2 data-t="oTitle"></h2>
+    <form novalidate><div class="slab"></div>
+      <p class="hint" role="alert"></p><button class="seal" data-t="send"></button><p class="small" data-t="sendNote"></p></form>
+    <ol class="stamps" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+  </section>
+</main>
+<footer>
+  <a class="last" href="#top" data-t="last"></a><img class="pot" src="/img/pot-ash.webp" alt="" width="760" height="800" loading="lazy">
+  <div><p data-t="credits"></p><p data-t="madeup"></p></div>
+</footer>
+<button type="button" id="pill" hidden><i aria-hidden="true"></i><span></span></button>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
